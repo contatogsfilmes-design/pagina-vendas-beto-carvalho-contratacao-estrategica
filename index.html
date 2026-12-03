@@ -285,6 +285,86 @@
   footer{background:var(--verde-escuro-2); color:var(--texto-claro); padding:36px 0; text-align:center; font-size:13px;}
   footer img{height:32px; margin:0 auto 14px; filter:brightness(0) invert(1); opacity:.85;}
   footer .disclaimer{opacity:.55; max-width:520px; margin:10px auto 0; font-size:11.5px;}
+
+  /* ===== TESTE: VOCE E UM BOM GERENTE? ===== */
+  .teste{background:var(--verde-escuro); color:var(--branco);}
+  .teste .section-head h2{color:var(--branco);}
+  .teste .section-head p{color:var(--texto-claro);}
+  .teste .section-head .eyebrow{color:var(--verde-vivo-2);}
+  .teste .section-head .eyebrow::before{background:var(--verde-vivo-2);}
+  .quiz{
+    max-width:760px; margin:0 auto; background:var(--branco); color:var(--verde-escuro);
+    border-radius:26px; padding:40px; box-shadow:0 24px 60px rgba(0,0,0,0.3);
+  }
+  .quiz-intro{text-align:center;}
+  .quiz-intro .icone{font-size:44px; margin-bottom:10px;}
+  .quiz-intro h3{font-size:24px; font-weight:800; margin-bottom:12px;}
+  .quiz-intro p{color:#4b5c50; font-size:15.5px; margin-bottom:8px;}
+  .quiz-intro .quiz-meta{display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin:20px 0 28px;}
+  .quiz-intro .quiz-meta span{
+    background:var(--creme); border:1px solid #e0ded2; padding:7px 14px; border-radius:100px;
+    font-size:13px; font-weight:600;
+  }
+  .quiz-topo{display:flex; justify-content:space-between; align-items:center; font-size:13px; font-weight:700; color:#5a6b5e; margin-bottom:10px;}
+  .quiz-barra{height:8px; background:#ecebe3; border-radius:100px; overflow:hidden; margin-bottom:30px;}
+  .quiz-barra div{height:100%; width:0; background:var(--verde-vivo); border-radius:100px; transition:width .3s ease;}
+  .quiz-pergunta h3{font-size:21px; font-weight:800; line-height:1.35; margin-bottom:22px;}
+  .quiz-opcoes{display:flex; flex-direction:column; gap:12px;}
+  .quiz-opcao{
+    display:flex; gap:14px; align-items:center; width:100%; text-align:left;
+    background:var(--creme); border:2px solid #e7e5da; border-radius:16px; padding:16px 18px;
+    font-family:inherit; font-size:15px; font-weight:600; color:var(--verde-escuro); cursor:pointer;
+    transition:border-color .15s ease, background .15s ease, transform .15s ease;
+  }
+  .quiz-opcao:hover{border-color:var(--verde-vivo); transform:translateY(-1px);}
+  .quiz-opcao.marcada{border-color:var(--verde-vivo); background:#eef8e4;}
+  .quiz-opcao .letra{
+    flex-shrink:0; width:32px; height:32px; border-radius:50%; background:var(--verde-escuro); color:var(--verde-vivo-2);
+    display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:800;
+  }
+  .quiz-voltar{
+    margin-top:22px; background:none; border:none; font-family:inherit; font-size:14px; font-weight:700;
+    color:#5a6b5e; cursor:pointer; padding:4px 0;
+  }
+  .quiz-voltar:hover{color:var(--verde-escuro);}
+  .quiz-resultado .nota{text-align:center; margin-bottom:28px;}
+  .quiz-resultado .nota-num{font-size:56px; font-weight:900; line-height:1; color:var(--verde-vivo);}
+  .quiz-resultado .nota-num small{font-size:22px; color:#9aa79d; font-weight:800;}
+  .quiz-resultado .nota-perfil{
+    display:inline-block; margin:14px 0 12px; background:var(--verde-escuro); color:var(--verde-vivo-2);
+    font-weight:800; font-size:13px; letter-spacing:.5px; text-transform:uppercase; padding:7px 16px; border-radius:100px;
+  }
+  .quiz-resultado .nota h3{font-size:24px; font-weight:800; margin-bottom:10px;}
+  .quiz-resultado .nota p{color:#4b5c50; font-size:15.5px; max-width:580px; margin:0 auto;}
+  .quiz-bloco{margin-top:26px;}
+  .quiz-bloco h4{font-size:13px; text-transform:uppercase; letter-spacing:1px; font-weight:800; color:#5a6b5e; margin-bottom:12px;}
+  .quiz-ponto{border-radius:14px; padding:16px 18px; margin-bottom:10px; font-size:14.5px;}
+  .quiz-ponto b{display:block; font-size:15px; margin-bottom:4px;}
+  .quiz-ponto.atencao{background:#fff6e8; border-left:5px solid #e8a33d; color:#4a3b22;}
+  .quiz-ponto.forte{background:#eef8e4; border-left:5px solid var(--verde-vivo); color:#24402d;}
+  .quiz-curso{
+    margin-top:30px; background:var(--verde-escuro); color:var(--branco); border-radius:20px; padding:32px;
+  }
+  .quiz-curso .eyebrow{margin-bottom:10px;}
+  .quiz-curso h4{font-size:21px; font-weight:800; margin-bottom:12px; line-height:1.3;}
+  .quiz-curso p{color:var(--texto-claro); font-size:15px; margin-bottom:16px;}
+  .quiz-curso ul{list-style:none; margin-bottom:24px;}
+  .quiz-curso li{display:flex; gap:10px; padding:7px 0; font-size:14.5px; color:var(--texto-claro);}
+  .quiz-curso li::before{content:'✓'; color:var(--verde-vivo-2); font-weight:900;}
+  .quiz-curso .btn{width:100%;}
+  .quiz-curso .preco{text-align:center; margin-top:12px; font-size:13.5px; color:var(--texto-claro);}
+  .quiz-refazer{display:block; margin:20px auto 0;}
+  .quiz .btn{border:none; font-family:inherit; cursor:pointer; text-align:center;}
+  .quiz-pular{display:block; width:fit-content; margin:22px auto 0; font-size:13.5px; font-weight:600; color:#5a6b5e; text-decoration:underline;}
+  .quiz-pular:hover{color:var(--verde-escuro);}
+  .teste{scroll-margin-top:0;}
+  #quiz{scroll-margin-top:20px;}
+
+  @media (max-width:600px){
+    .quiz{padding:26px 20px; border-radius:20px;}
+    .quiz-pergunta h3{font-size:18px;}
+    .quiz-curso{padding:24px 20px;}
+  }
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -383,6 +463,18 @@ src="https://www.facebook.com/tr?id=1378146853885064&ev=PageView&noscript=1"
         </div>
       </div>
       <div class="dor-reframe">Tem solução, e ela começa <b>antes da pessoa entrar</b> — não depois que ela já foi treinada e foi embora.</div>
+    </div>
+  </section>
+
+  <!-- TESTE: VOCE E UM BOM GERENTE? -->
+  <section class="teste" id="teste">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Teste rápido e gratuito</span>
+        <h2>Você é um bom gerente? Descubra em 2 minutos</h2>
+        <p>8 perguntas sobre como você contrata e lidera o seu time. Responda com sinceridade: no final você vê os seus pontos fortes e onde está perdendo gente.</p>
+      </div>
+      <div class="quiz" id="quiz" aria-live="polite"></div>
     </div>
   </section>
 
@@ -553,6 +645,266 @@ src="https://www.facebook.com/tr?id=1378146853885064&ev=PageView&noscript=1"
     <div>Beto Carvalho — Desenvolvendo Pessoas</div>
     <p class="disclaimer">© Beto Carvalho 2026. Todos os direitos reservados.</p>
   </footer>
+
+<script>
+(function(){
+  var CHECKOUT = 'https://pay.kiwify.com.br/MJ13hsM';
+
+  // Cada opcao vale 0, 1 ou 2 pontos. (Perfil, integracao e saida estao "curso: false" ate confirmar a grade com o Beto.) "curso: true" = tema ensinado no curso de Contratacao Estrategica.
+  var PERGUNTAS = [
+    {
+      tema: 'Atração de candidatos', curso: true,
+      texto: 'Quando você abre uma vaga, quantos candidatos costuma ter pra escolher?',
+      opcoes: [
+        ['Só um. Contrato quem aparece, porque não tem gente.', 0],
+        ['Dois ou três, e quase sempre fico com o "menos pior".', 1],
+        ['Vários. Consigo comparar e escolher o melhor.', 2]
+      ],
+      atencao: 'Você está contratando por falta de opção. Com um candidato só, não existe escolha, existe sorte. E é aqui que nasce a maior parte da rotatividade.',
+      forte: 'Você consegue atrair gente suficiente pra escolher de verdade.',
+      aprende: 'Como atrair mais candidatos e sair do "único que apareceu"'
+    },
+    {
+      tema: 'Perfil da vaga', curso: false,
+      texto: 'Antes de anunciar a vaga, você define o perfil da pessoa que precisa?',
+      opcoes: [
+        ['Não. Preciso de gente pra ontem, qualquer um serve.', 0],
+        ['Tenho uma ideia na cabeça, mas nada escrito.', 1],
+        ['Sim. Sei o que a pessoa vai fazer, o comportamento que espero e o que não aceito.', 2]
+      ],
+      atencao: 'Sem perfil definido, você não sabe o que procurar e acaba escolhendo pela simpatia ou pela pressa.',
+      forte: 'Você sabe exatamente quem procura antes de abrir a vaga.',
+      aprende: 'Como montar o perfil da vaga antes de anunciar'
+    },
+    {
+      tema: 'Entrevista e seleção', curso: true,
+      texto: 'Como é a sua entrevista com o candidato?',
+      opcoes: [
+        ['Uma conversa rápida. Se parecer gente boa, entra.', 0],
+        ['Pergunto onde trabalhou e o que sabe fazer.', 1],
+        ['Tenho um roteiro, com perguntas sobre situações reais do dia a dia.', 2]
+      ],
+      atencao: 'A entrevista no "feeling" deixa passar quem vai dar problema daqui a três meses. Boa conversa não é garantia de bom funcionário.',
+      forte: 'Sua entrevista tem método e testa situações reais.',
+      aprende: 'Um processo de seleção que funciona mesmo sem RH'
+    },
+    {
+      tema: 'Integração do contratado', curso: false,
+      texto: 'Como é o primeiro dia de quem você contrata?',
+      opcoes: [
+        ['Já vai direto pro serviço e aprende fazendo.', 0],
+        ['Alguém mostra o básico por cima.', 1],
+        ['Tem integração: apresento a equipe, as regras e quem vai acompanhar a pessoa.', 2]
+      ],
+      atencao: 'Quem é jogado no serviço sem integração se sente perdido e é o primeiro a pedir as contas.',
+      forte: 'Quem chega na sua equipe é bem recebido e sabe o que esperar.',
+      aprende: 'Como receber o novo funcionário pra ele não ir embora no primeiro mês'
+    },
+    {
+      tema: 'Rotatividade', curso: true,
+      texto: 'Você sabe quantas pessoas saíram da sua equipe nos últimos 12 meses?',
+      opcoes: [
+        ['Não sei direito, mas foi muita gente.', 0],
+        ['Saíram algumas. Acho que é normal.', 1],
+        ['Sei o número e acompanho isso.', 2]
+      ],
+      atencao: 'Quem não mede a rotatividade não percebe quanto dinheiro está perdendo repondo gente o ano inteiro.',
+      forte: 'Você conhece a rotatividade real da sua operação.',
+      aprende: 'Como fazer o diagnóstico da rotatividade real da sua operação'
+    },
+    {
+      tema: 'Quando alguém pede as contas', curso: false,
+      texto: 'Quando um funcionário pede as contas, o que você faz?',
+      opcoes: [
+        ['Abro outra vaga correndo pra repor.', 0],
+        ['Pergunto o motivo por cima.', 1],
+        ['Converso, anoto o motivo e corrijo o que causou a saída.', 2]
+      ],
+      atencao: 'Repor sem entender por que a pessoa saiu faz o mesmo erro se repetir na próxima contratação.',
+      forte: 'Você aprende com cada saída e corrige a causa.',
+      aprende: 'Como corrigir lá na entrada o que faz as pessoas irem embora'
+    },
+    {
+      tema: 'Feedback', curso: false,
+      texto: 'Com que frequência você dá feedback pro seu time?',
+      opcoes: [
+        ['Só quando dá problema.', 0],
+        ['De vez em quando, quando lembro.', 1],
+        ['Sempre. Elogio e corrijo na hora certa, olho no olho.', 2]
+      ],
+      atencao: 'Feedback só na hora da bronca faz o time trabalhar com medo, e não com vontade.',
+      forte: 'Você conversa com o time com frequência, e não só quando dá problema.'
+    },
+    {
+      tema: 'Liderança e delegação', curso: false,
+      texto: 'Se você precisasse ficar 15 dias fora, como ficaria a operação?',
+      opcoes: [
+        ['Para ou vira bagunça.', 0],
+        ['Anda, mas me ligam o dia inteiro.', 1],
+        ['Anda normal. Tenho gente preparada.', 2]
+      ],
+      atencao: 'Se tudo depende de você, você não tem uma equipe, tem ajudantes. E isso começa por quem você escolhe colocar dentro.',
+      forte: 'Você formou gente de confiança, e a operação não depende só de você.'
+    }
+  ];
+
+  var PERFIS = [
+    {
+      ate: 6, rotulo: 'Gerente apagador de incêndio',
+      titulo: 'Você está trabalhando dobrado e perdendo gente',
+      texto: 'Hoje a sua gestão vive de apagar incêndio: contrata no desespero, treina quem vai embora e recomeça. A boa notícia é que isso tem conserto, e ele começa antes da pessoa entrar.'
+    },
+    {
+      ate: 11, rotulo: 'Gerente no meio do caminho',
+      titulo: 'Você tem uma boa base, mas tem furos que custam caro',
+      texto: 'Você já faz várias coisas certas, mas alguns pontos ainda deixam gente boa escapar. Corrigir esses furos é o que separa uma equipe que fica de uma equipe que roda.'
+    },
+    {
+      ate: 16, rotulo: 'Bom gerente',
+      titulo: 'Parabéns: você é um gerente acima da média',
+      texto: 'Você cuida bem do seu time. O próximo passo é blindar a contratação, pra cada vaga nova virar uma escolha entre os melhores, e não um risco.'
+    }
+  ];
+
+  var raiz = document.getElementById('quiz');
+  var respostas = [];
+  var atual = 0;
+  var avancando = false;
+  var concluido = false;   // terminou a enquete: botoes de compra vao direto pro checkout
+  var querComprar = false; // chegou na enquete por um botao de compra: mostra o link de pular
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function pular(){
+    return querComprar ? '<a class="quiz-pular" href="' + CHECKOUT + '">Já decidi, quero ir direto pro pagamento</a>' : '';
+  }
+
+  function intro(){
+    raiz.innerHTML =
+      '<div class="quiz-intro">' +
+        '<div class="icone">📋</div>' +
+        '<h3>Será que o problema está na sua contratação?</h3>' +
+        '<p>A maioria dos gerentes acha que o problema é o funcionário. Esse teste mostra o que está acontecendo de verdade na sua equipe.</p>' +
+        '<div class="quiz-meta"><span>⏱ 2 minutos</span><span>8 perguntas</span><span>Resultado na hora</span></div>' +
+        '<button class="btn" type="button" data-acao="comecar">Começar o teste →</button>' +
+        pular() +
+      '</div>';
+  }
+
+  function pergunta(){
+    var p = PERGUNTAS[atual];
+    var letras = ['A','B','C'];
+    var html =
+      '<div class="quiz-topo"><span>Pergunta ' + (atual + 1) + ' de ' + PERGUNTAS.length + '</span><span>' + esc(p.tema) + '</span></div>' +
+      '<div class="quiz-barra"><div style="width:' + (atual / PERGUNTAS.length * 100) + '%"></div></div>' +
+      '<div class="quiz-pergunta"><h3>' + esc(p.texto) + '</h3><div class="quiz-opcoes">';
+    p.opcoes.forEach(function(o, i){
+      var marcada = respostas[atual] === i ? ' marcada' : '';
+      html += '<button class="quiz-opcao' + marcada + '" type="button" data-acao="responder" data-i="' + i + '"><span class="letra">' + letras[i] + '</span><span>' + esc(o[0]) + '</span></button>';
+    });
+    html += '</div></div>';
+    if (atual > 0) html += '<button class="quiz-voltar" type="button" data-acao="voltar">← Voltar</button>';
+    html += pular();
+    raiz.innerHTML = html;
+  }
+
+  function resultado(){
+    concluido = true;
+    var total = 0, atencao = [], fortes = [], aprende = [];
+    PERGUNTAS.forEach(function(p, i){
+      var pts = p.opcoes[respostas[i]][1];
+      total += pts;
+      if (pts < 2) {
+        atencao.push(p);
+        if (p.curso) aprende.push(p.aprende);
+      } else {
+        fortes.push(p);
+      }
+    });
+    var perfil = PERFIS.filter(function(f){ return total <= f.ate; })[0];
+
+    // Se nao marcou nenhum ponto fraco de contratacao, mostra o que o curso ensina no geral.
+    if (!aprende.length) {
+      aprende = ['Como atrair mais candidatos e escolher entre os melhores', 'Um processo de seleção que funciona mesmo sem RH', 'Como aplicar o método já na próxima vaga que você abrir'];
+    }
+
+    var html =
+      '<div class="quiz-resultado">' +
+        '<div class="nota">' +
+          '<div class="nota-num">' + total + '<small>/' + (PERGUNTAS.length * 2) + '</small></div>' +
+          '<div class="nota-perfil">' + esc(perfil.rotulo) + '</div>' +
+          '<h3>' + esc(perfil.titulo) + '</h3>' +
+          '<p>' + esc(perfil.texto) + '</p>' +
+        '</div>';
+
+    if (atencao.length) {
+      html += '<div class="quiz-bloco"><h4>⚠ Pontos de atenção no que você marcou</h4>';
+      atencao.forEach(function(p){ html += '<div class="quiz-ponto atencao"><b>' + esc(p.tema) + '</b>' + esc(p.atencao) + '</div>'; });
+      html += '</div>';
+    }
+    if (fortes.length) {
+      html += '<div class="quiz-bloco"><h4>✓ O que você já faz bem</h4>';
+      fortes.forEach(function(p){ html += '<div class="quiz-ponto forte"><b>' + esc(p.tema) + '</b>' + esc(p.forte) + '</div>'; });
+      html += '</div>';
+    }
+
+    html +=
+        '<div class="quiz-curso">' +
+          '<span class="eyebrow">Recomendação do Beto pra você</span>' +
+          '<h4>Curso Contratação Estratégica de Pessoas</h4>' +
+          '<p>' + (atencao.length
+            ? 'A maior parte dos pontos que você marcou começa no mesmo lugar: a contratação. Quando você escolhe certo, o time fica, rende mais e dá menos dor de cabeça.'
+            : 'Você já está acima da média. O curso é o que vai fazer cada nova vaga virar uma escolha entre os melhores.') + '</p>' +
+          '<p style="margin-bottom:8px;"><b style="color:#fff;">No curso você aprende:</b></p>' +
+          '<ul>' + aprende.map(function(a){ return '<li>' + esc(a) + '</li>'; }).join('') + '</ul>' +
+          '<a href="' + CHECKOUT + '" class="btn">Quero corrigir minha contratação →</a>' +
+          '<div class="preco">Acesso imediato · R$ 89,90 ou em até 12x no cartão</div>' +
+        '</div>' +
+        '<button class="quiz-voltar quiz-refazer" type="button" data-acao="refazer">↻ Refazer o teste</button>' +
+      '</div>';
+    raiz.innerHTML = html;
+  }
+
+  function rolarProQuiz(){
+    var topo = raiz.getBoundingClientRect().top;
+    if (topo < 0 || topo > window.innerHeight * 0.5) raiz.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+  raiz.addEventListener('click', function(e){
+    var alvo = e.target.closest('[data-acao]');
+    if (!alvo) return;
+    var acao = alvo.getAttribute('data-acao');
+    if (acao === 'comecar') { atual = 0; respostas = []; pergunta(); }
+    else if (acao === 'responder') {
+      if (avancando) return;
+      avancando = true;
+      respostas[atual] = Number(alvo.getAttribute('data-i'));
+      alvo.classList.add('marcada');
+      setTimeout(function(){
+        avancando = false;
+        atual++;
+        if (atual < PERGUNTAS.length) pergunta(); else resultado();
+        rolarProQuiz();
+      }, 220);
+    }
+    else if (acao === 'voltar') { atual--; pergunta(); }
+    else if (acao === 'refazer') { intro(); rolarProQuiz(); }
+  });
+
+  // Botoes de compra da pagina: primeiro a enquete, depois o checkout (sem JS, vao direto pro checkout).
+  document.querySelectorAll('a.btn[href="' + CHECKOUT + '"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      if (concluido || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      querComprar = true;
+      if (respostas.length) pergunta(); else intro();
+      raiz.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  intro();
+})();
+</script>
 
 </body>
 </html>
